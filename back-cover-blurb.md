@@ -4,4 +4,10 @@ Rationality from AI to Zombies is a book about getting our understanding of the 
 
 # About the Author
 
+Eliezer Yudkowsky is a decision theorist and mathematician who works on
+foundational issues in Artificial General Intelligence (AGI), the
+theoretical study of domain-general problem-solving systems.
+Yudkowsky's work in AI has been a major driving force
+behind his exploration of the psychology of human rationality.
+
 Eliezer Yudkowsky is the author of many works including _Harry Potter and the Methods of Rationality_ and the chapter "Cognitive Biases Potentially Affecting Judgement of Global Risks" in _Global Catastrophic Risks_  He is a research fellow and a co-founder of the Machine Intelligence Research Institute. 

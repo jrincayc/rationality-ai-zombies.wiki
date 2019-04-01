@@ -1,3 +1,5 @@
+Note this includes portions from the Rationality From AI to Zombies, and so this is licensed under the book's license.
+
 # About the Book
 
 Rationality from AI to Zombies is a book about getting our understanding of the world right, even when it might not be easy or there is uncertainty or we have bias.  Containing a collection of two years of blog posts edited into cohesive whole it covers topics from changing your mind, Bayesian reasoning, to philosophical zombies and implications of Artificial Intelligence.  Included are practical methods of improving your rationality, inspirational essays and illustrative stories.
